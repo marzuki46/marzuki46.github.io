@@ -173,3 +173,30 @@ html{scroll-padding-top:90px}
  .wa-launcher svg{width:28px;height:28px}
  .wa-panel{max-height:calc(100dvh - 92px)}
 }
+
+/* v2.4: hub & artikel bisnis Soloraya + funnel CTA */
+.service-grid.article-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.article-kicker{font-size:.72rem;font-weight:780;letter-spacing:.09em;text-transform:uppercase;color:var(--accent-dark);margin:0 0 2px}
+.service-card .article-kicker{flex:none;font-size:.72rem;line-height:1.4}
+.article-card .card-image{aspect-ratio:1.9;margin-bottom:14px}
+.funnel-cta{padding:46px 0;background:linear-gradient(125deg,#0d2b41,#0d4a55);color:#fff;border-block:1px solid #0b3a47}
+.funnel-inner{display:flex;justify-content:space-between;align-items:center;gap:26px}
+.funnel-cta h2{color:#fff;margin:0 0 10px;font-size:clamp(1.45rem,2.6vw,2rem)}
+.funnel-cta p{color:#cfe4ea;max-width:640px;margin:0;font-size:.95rem;line-height:1.65}
+.funnel-eyebrow{color:#8fd6cd;margin-bottom:8px}
+.funnel-actions{display:flex;gap:10px;flex-wrap:wrap;flex:none}
+.funnel-actions .btn{font-size:.92rem}
+.funnel-actions .btn.outline{background:transparent!important;border-color:#8fb8c4!important;color:#fff!important}
+.funnel-actions .btn.outline:hover{background:#ffffff1f!important;border-color:#fff!important}
+@media(max-width:1000px){
+ .service-grid.article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .funnel-inner{display:block}
+ .funnel-actions{margin-top:20px}
+}
+@media(max-width:700px){
+ .service-grid.article-grid{grid-template-columns:minmax(0,1fr)}
+ .funnel-cta{padding:34px 0}
+ .funnel-actions{flex-direction:column;align-items:stretch}
+ .funnel-actions .btn{width:100%}
+ .article-card .card-image{aspect-ratio:2.1}
+}
